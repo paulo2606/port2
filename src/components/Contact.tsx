@@ -56,13 +56,27 @@ export default function Contact() {
         ease: "power3.out",
         scrollTrigger: { trigger: ".contact__links", start: "top 88%" },
       });
+      gsap.from(".contact__laptop", {
+        x: 60,
+        opacity: 0,
+        duration: 0.9,
+        ease: "power3.out",
+        scrollTrigger: { trigger: ".contact__visual", start: "top 85%" },
+      });
+      gsap.to(".contact__laptop", {
+        y: -14,
+        duration: 3.6,
+        yoyo: true,
+        repeat: -1,
+        ease: "sine.inOut",
+      });
     }, rootRef);
     return () => ctx.revert();
   }, []);
 
   return (
     <section id="contato" ref={rootRef} className="contact">
-      <div className="container">
+      <div className="container contact__inner">
         <div className="contact__panel">
           <span className="eyebrow">Contato</span>
           <h2 className="contact__title">
@@ -103,6 +117,15 @@ export default function Contact() {
               </a>
             ))}
           </div>
+        </div>
+
+        <div className="contact__visual">
+          <img
+            src="/images/laptop.webp"
+            alt=""
+            className="contact__laptop"
+            loading="lazy"
+          />
         </div>
       </div>
     </section>
