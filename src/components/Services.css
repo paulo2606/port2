@@ -27,7 +27,7 @@
 
 .service-card {
   padding: 32px 28px;
-  border-radius: 20px;
+  border-radius: 0;
   background: var(--surface);
   border: 1px solid var(--border);
   transition: transform 0.3s ease, border-color 0.3s ease;
@@ -73,7 +73,7 @@
   position: relative;
   width: min(380px, 88%);
   background: var(--code-bg);
-  border-radius: 20px;
+  border-radius: 0;
   padding: 20px 22px 26px;
   transform: rotate(4deg);
   box-shadow: 0 30px 60px -24px rgba(11, 43, 48, 0.55);
