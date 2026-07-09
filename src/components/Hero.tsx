@@ -35,7 +35,6 @@ export default function Hero() {
 
   return (
     <section id="top" ref={rootRef} className="hero">
-      {/* TODO: substituir por imagem/vídeo gerado na Higgsfield (background-image ou <video>) */}
       <div className="hero__bg" />
       <div className="hero__overlay" />
 

@@ -7,18 +7,14 @@
   overflow: hidden;
 }
 
-/* Placeholder art director background — swap for the Higgsfield image/video */
 .hero__bg {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background:
-    radial-gradient(circle at 18% 22%, rgba(255, 107, 84, 0.4), transparent 45%),
-    radial-gradient(circle at 82% 28%, rgba(95, 217, 201, 0.35), transparent 50%),
-    radial-gradient(circle at 50% 100%, rgba(14, 107, 111, 0.65), transparent 60%),
-    #0b2b30;
+  background-image: url("/images/hero-bg.webp");
   background-size: cover;
   background-position: center;
+  background-color: #0b2b30;
 }
 
 .hero__overlay {
