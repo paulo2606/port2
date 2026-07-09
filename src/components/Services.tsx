@@ -28,12 +28,11 @@ export default function Services() {
         ease: "power2.out",
         scrollTrigger: { trigger: ".services__visual", start: "top 80%" },
       });
-      gsap.from(".hero__mock-badge", {
+      gsap.from(".hero__mock-flash", {
         y: 16,
         opacity: 0,
-        scale: 0.85,
+        scale: 0.7,
         duration: 0.6,
-        stagger: 0.15,
         scrollTrigger: { trigger: ".services__visual", start: "top 80%" },
       });
 
@@ -45,20 +44,12 @@ export default function Services() {
         repeat: -1,
         ease: "sine.inOut",
       });
-      gsap.to(".hero__mock-badge--top", {
-        y: 10,
+      gsap.to(".hero__mock-flash", {
+        y: -12,
         duration: 3.2,
         yoyo: true,
         repeat: -1,
         ease: "sine.inOut",
-      });
-      gsap.to(".hero__mock-badge--bottom", {
-        y: -10,
-        duration: 3.8,
-        yoyo: true,
-        repeat: -1,
-        ease: "sine.inOut",
-        delay: 0.3,
       });
 
       gsap.from(".service-card", {
@@ -113,12 +104,9 @@ export default function Services() {
               </pre>
             </div>
 
-            <div className="hero__mock-badge hero__mock-badge--top">
-              🎯 Web · Sistemas · Automação
-            </div>
-            <div className="hero__mock-badge hero__mock-badge--bottom">
-              ⚡ Resposta em até 24h
-            </div>
+            <span className="hero__mock-flash" aria-hidden="true">
+              ⚡
+            </span>
           </div>
         </div>
 

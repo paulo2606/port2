@@ -131,31 +131,14 @@
   color: #7fd0ff;
 }
 
-.hero__mock-badge {
+.hero__mock-flash {
   position: absolute;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--font-heading);
-  font-weight: 600;
-  font-size: 13.5px;
-  background: var(--surface);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: 100px;
-  padding: 11px 18px;
-  box-shadow: 0 16px 32px -18px rgba(15, 30, 32, 0.35);
-  white-space: nowrap;
-}
-
-.hero__mock-badge--top {
-  top: 2%;
-  left: -4%;
-}
-
-.hero__mock-badge--bottom {
-  bottom: 6%;
-  right: -2%;
+  top: -6%;
+  right: 2%;
+  font-size: 34px;
+  line-height: 1;
+  background: transparent;
+  filter: drop-shadow(0 6px 14px rgba(255, 107, 84, 0.35));
 }
 
 @media (max-width: 980px) {
@@ -168,12 +151,8 @@
     margin-top: 12px;
   }
 
-  .hero__mock-badge--top {
-    left: 2%;
-  }
-
-  .hero__mock-badge--bottom {
-    right: 2%;
+  .hero__mock-flash {
+    right: 4%;
   }
 }
 
