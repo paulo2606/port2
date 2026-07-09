@@ -73,7 +73,7 @@
   position: relative;
   width: min(380px, 88%);
   background: var(--code-bg);
-  border-radius: 0;
+  border-radius: 20px;
   padding: 20px 22px 26px;
   transform: rotate(4deg);
   box-shadow: 0 30px 60px -24px rgba(11, 43, 48, 0.55);
@@ -133,12 +133,12 @@
 
 .hero__mock-flash {
   position: absolute;
-  top: -6%;
-  right: 2%;
-  font-size: 34px;
-  line-height: 1;
+  bottom: -8%;
+  left: -6%;
+  width: 190px;
+  height: auto;
   background: transparent;
-  filter: drop-shadow(0 6px 14px rgba(255, 107, 84, 0.35));
+  filter: drop-shadow(0 12px 20px rgba(255, 107, 84, 0.35));
 }
 
 @media (max-width: 980px) {
@@ -152,7 +152,8 @@
   }
 
   .hero__mock-flash {
-    right: 4%;
+    left: 2%;
+    width: 72px;
   }
 }
 

@@ -104,9 +104,12 @@ export default function Services() {
               </pre>
             </div>
 
-            <span className="hero__mock-flash" aria-hidden="true">
-              ⚡
-            </span>
+            <img
+              src="/images/flash-3d.webp"
+              alt=""
+              className="hero__mock-flash"
+              aria-hidden="true"
+            />
           </div>
         </div>
 
