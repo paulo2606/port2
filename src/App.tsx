@@ -16,6 +16,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <div className="night-light-overlay" aria-hidden="true" />
     </>
   );
 }

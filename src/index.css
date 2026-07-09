@@ -167,3 +167,12 @@ section {
   background: var(--accent);
   color: var(--on-accent);
 }
+
+.night-light-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  background: rgba(255, 130, 25, 0.32);
+  mix-blend-mode: multiply;
+}
