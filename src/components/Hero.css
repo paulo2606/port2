@@ -1,0 +1,111 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 140px 0 100px;
+  overflow: hidden;
+}
+
+/* Placeholder art director background — swap for the Higgsfield image/video */
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(255, 107, 84, 0.4), transparent 45%),
+    radial-gradient(circle at 82% 28%, rgba(95, 217, 201, 0.35), transparent 50%),
+    radial-gradient(circle at 50% 100%, rgba(14, 107, 111, 0.65), transparent 60%),
+    #0b2b30;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 18, 20, 0.35) 0%,
+    rgba(8, 18, 20, 0.55) 55%,
+    rgba(8, 18, 20, 0.78) 100%
+  );
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+}
+
+.hero__eyebrow {
+  margin-bottom: 24px;
+  color: #ffb199;
+}
+
+.hero__eyebrow::before {
+  background: #ffb199;
+  box-shadow: 0 0 10px 1px rgba(255, 177, 153, 0.5);
+}
+
+.hero__title {
+  font-size: clamp(40px, 6.2vw, 74px);
+  margin-bottom: 26px;
+  color: #ffffff;
+}
+
+.hero__title-line {
+  display: block;
+}
+
+.hero {
+  --gradient: linear-gradient(135deg, #ff9472, #5fe3d3);
+}
+
+.hero__sub {
+  font-size: clamp(16px, 1.6vw, 19px);
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 560px;
+  margin-bottom: 40px;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 56px;
+}
+
+.hero .btn-ghost {
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+}
+
+.hero .btn-ghost:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.hero__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hero__skill {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 120px 0 70px;
+  }
+}
