@@ -10,19 +10,35 @@ const links = [
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const [overHero, setOverHero] = useState(true);
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const hero = document.getElementById("top");
+
+    const onScroll = () => {
+      setScrolled(window.scrollY > 12);
+      const heroHeight = hero?.offsetHeight ?? window.innerHeight;
+      setOverHero(window.scrollY < heroHeight - 80);
+    };
+
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, []);
 
   const handleLinkClick = () => setOpen(false);
 
   return (
-    <header className={`navbar ${scrolled ? "navbar--scrolled" : ""}`}>
+    <header
+      className={`navbar ${scrolled ? "navbar--scrolled" : ""} ${
+        overHero && !open ? "navbar--transparent" : ""
+      }`}
+    >
       <div className="container navbar__inner">
         <a href="#top" className="navbar__logo">
           {profile.brand}

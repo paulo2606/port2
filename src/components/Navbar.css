@@ -17,6 +17,32 @@
   box-shadow: 0 8px 30px -22px rgba(20, 20, 35, 0.5);
 }
 
+.navbar--transparent {
+  background: transparent;
+  border-bottom-color: transparent;
+  box-shadow: none;
+}
+
+.navbar--transparent .navbar__logo {
+  color: #ffffff;
+}
+
+.navbar--transparent .navbar__links a {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.navbar--transparent .navbar__links a:hover {
+  color: #ffffff;
+}
+
+.navbar--transparent .navbar__toggle {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.navbar--transparent .navbar__toggle span {
+  background: #ffffff;
+}
+
 .navbar__inner {
   display: flex;
   align-items: center;
